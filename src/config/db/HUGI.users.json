@@ -1,0 +1,131 @@
+[{
+  "_id": {
+    "$oid": "68499cb100f5b203db6e5943"
+  },
+  "name": "Nguyễn Đình Minh",
+  "email": "creater@gmail.com",
+  "role": "user",
+  "password": "$2b$10$MD4Y49Bubk1uBoEtNH6yNu1ONSIWdhABq/NYu.YjH1F4JDhzga70W",
+  "createdAt": {
+    "$date": "2025-06-11T15:11:45.938Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-11T15:11:45.938Z"
+  },
+  "__v": 0,
+  "avatar": ""
+},
+{
+  "_id": {
+    "$oid": "68517a9ebe68f6555590b337"
+  },
+  "name": "Nguyễn Đình Minh Bin",
+  "email": "admin@gmail.com",
+  "role": "admin",
+  "password": "$2b$10$gdKh11J5bdCHJ84FzY./n.Ow6xSX7jfPVbKQVPqCWWYJbMVNr.PLa",
+  "createdAt": {
+    "$date": "2025-06-17T14:24:30.732Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-08T13:59:49.186Z"
+  },
+  "__v": 0,
+  "dob": "",
+  "phone": "0395249213",
+  "avatar": "/uploads/1754660506339_slide46.jpeg"
+},
+{
+  "_id": {
+    "$oid": "6862aaae4f028c788aa7051e"
+  },
+  "name": "Nguyễn Đình Mạnh Tường",
+  "email": "manhtuong@gmail.com",
+  "phone": "0988770202",
+  "dob": "2011-11-11",
+  "role": "CEO",
+  "password": "$2b$10$hplqoGG77wWJdFZ73QA2j.Ct8te6CnY6Gh9ZyeyJ95AalXC5oehNS",
+  "createdAt": {
+    "$date": "2025-06-30T15:18:06.084Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-27T08:55:33.612Z"
+  },
+  "__v": 0,
+  "avatar": "/uploads/1753606533612_cottages-in-the-middle-of-beach-753626.jpg"
+},
+{
+  "_id": {
+    "$oid": "688262d9135e824a086b4b03"
+  },
+  "name": "test",
+  "email": "deadpool142368721@gmail.com",
+  "phone": "0988770200",
+  "dob": "1111-11-11",
+  "role": "user",
+  "password": "$2b$10$.pJYXbFg1Ilt8.Y4obRAQe0w7kHM2mzY0uQztHut65MfPuOjjmMPS",
+  "avatar": "/uploads/1753604558454_building-with-tree-1534057.jpg",
+  "createdAt": {
+    "$date": "2025-07-24T16:44:09.457Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-27T08:22:38.455Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6885fa2db22fe4853849e2fa"
+  },
+  "name": "Tài khoản",
+  "email": "nva@gmail.com",
+  "phone": "0988770203",
+  "dob": "0011-11-11",
+  "role": "manager",
+  "password": "$2b$10$q6s0fzuwOkFPOBDxzi57B.5wYWUQ8bE4gEuXwDs7tAt28w8PWtxhW",
+  "avatar": "",
+  "createdAt": {
+    "$date": "2025-07-27T10:06:37.670Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-27T10:07:23.987Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6885fa7cb22fe4853849e306"
+  },
+  "name": "Tài khoản 4",
+  "email": "quantrimang021@gmail.com",
+  "phone": "0395249212",
+  "dob": "2025-07-11",
+  "role": "user",
+  "password": "$2b$10$PQLUzPXwrVqhZGh5Oe4WYuTJkFJ7q9NPSdvVeLsbJccbEoHyPk22G",
+  "avatar": "/uploads/1753611154313_thumb-1920-1354103.png",
+  "createdAt": {
+    "$date": "2025-07-27T10:07:56.551Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-27T10:12:34.314Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6885faa0b22fe4853849e30f"
+  },
+  "name": "Tài khoản 5",
+  "email": "quantrimang0@gmail.com",
+  "phone": "09887702472",
+  "dob": "2025-07-11",
+  "role": "CEO",
+  "password": "$2b$10$RDgMQm.2UKjtghtyrdeHNODuxtxYzgZwetxmo6CWeCTZCi.4uotaG",
+  "avatar": "",
+  "createdAt": {
+    "$date": "2025-07-27T10:08:32.751Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-27T10:08:32.751Z"
+  },
+  "__v": 0
+}]
